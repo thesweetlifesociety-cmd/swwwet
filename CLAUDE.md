@@ -26,6 +26,15 @@ The page is built as one document with three parts, all inside `index.html`:
 - **Accessibility/motion**: every animation has a `@media (prefers-reduced-motion: reduce)` override — preserve this when adding motion. Focus styles use `:focus-visible` with a blue outline.
 - **Responsive**: mobile breakpoints are mainly `max-width:820px` (collapses nav links, single-column grids, shows the `.sticky-book` bottom CTA) and `980px`/`1200px` for the hero photo.
 
+## Private album page (`/good-vibes`)
+
+`good-vibes/index.html` is a promoter-only EPK for the album *Good Vibes for the Masses* (out 30 April 2027), sent by email for 2027 booking. It reuses the same `:root` tokens and components as `index.html` — keep the two palettes in sync. Rules for this page:
+
+- **Never indexed, never linked**: it carries `<meta name="robots" content="noindex…">` and `vercel.json` adds an `X-Robots-Tag` header for `/good-vibes*`. Don't link it from `index.html`, a sitemap or `robots.txt`.
+- **No unreleased audio files** anywhere in `assets/` — anything deployed is publicly downloadable. Only already-released tracks (currently `why-not.mp3`) may be played; the full album is offered as a private stream on request.
+- Asset paths are `../assets/...`. Dropping the artwork in as `assets/img/album-cover.jpg` replaces the typographic CSS cover automatically.
+- `?c=<campaign>` in the URL is appended to every `mailto:` subject so replies show which mailing list they came from.
+
 ## Editing notes
 
 - Italian `<!-- … -->` comments mark intentional placeholder/swap points — e.g. the album art is text and can be replaced with an `<img>`; the `.hero-photo` supports a `cutout` class for pre-cut PNGs; the Spotify/Instagram embeds and social links are flagged to verify/replace. Honor these markers.

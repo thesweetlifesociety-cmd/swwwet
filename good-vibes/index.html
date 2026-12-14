@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Pagina EPK privata per promoter: NON indicizzata, NON linkata dal sito principale -->
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Good Vibes for the Masses — The Sweet Life Society | New album · Booking 2027</title>
+<meta name="description" content="The new album from The Sweet Life Society, out 30 April 2027. Promoter page: listen, release campaign, live formats and booking for 2027.">
+<meta property="og:title" content="Good Vibes for the Masses — The Sweet Life Society">
+<meta property="og:description" content="New album out 30 April 2027. Now booking festivals and clubs for 2027.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sweetlifesociety.com/good-vibes">
+<meta property="og:image" content="https://sweetlifesociety.com/assets/img/band-crowd-2.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f2c230'/%3E%3Ctext x='50' y='72' font-size='64' text-anchor='middle' font-family='Arial Black'%3E★%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+  /* Stessi token del sito principale (index.html) — cambiare la palette lì e qui insieme */
+  :root{
+    --yellow:#f2c230;
+    --yellow-deep:#e6b41e;
+    --ink:#15150f;
+    --blue:#1d6fd2;
+    --paper:#fdf6e3;
+    --night:#101418;
+    --max:1120px;
+    --shadow:6px 6px 0 var(--ink);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:130px}
+  body{
+    background:var(--yellow);color:var(--ink);
+    font-family:'Archivo',sans-serif;font-size:17px;line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:var(--blue);text-decoration:none}
+  a:focus-visible, button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+  ::selection{background:var(--blue);color:#fff}
+  .display{font-family:'Archivo Black','Archivo',sans-serif;text-transform:uppercase}
+
+  .halftone{position:relative}
+  .halftone::after{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.07;
+    background-image:radial-gradient(var(--ink) 1.2px, transparent 1.2px);
+    background-size:14px 14px;
+  }
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease, transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+  .label{
+    display:inline-block;background:var(--blue);color:#fff;
+    font-family:'Archivo Black',sans-serif;text-transform:uppercase;
+    font-size:.85rem;letter-spacing:.18em;padding:8px 18px;margin-bottom:18px;
+  }
+  .btn{
+    display:inline-block;background:var(--ink);color:var(--yellow)!important;
+    font-family:'Archivo Black',sans-serif;letter-spacing:.06em;text-transform:uppercase;
+    padding:13px 28px;border:3px solid var(--ink);cursor:pointer;font-size:1rem;
+    transition:all .15s ease;
+  }
+  .btn:hover{background:var(--blue);border-color:var(--ink);color:#fff!important;transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+  .btn.big{font-size:1.05rem;padding:18px 38px}
+  .btn.ghost{background:transparent;color:var(--ink)!important}
+  .btn.ghost:hover{background:var(--ink);color:var(--yellow)!important}
+
+  /* ---------- FIXED TOP AUDIO BAR (come il sito) ---------- */
+  .audiobar{
+    position:fixed;top:0;left:0;right:0;z-index:70;
+    display:flex;align-items:center;gap:16px;
+    background:#0c0f12;border-bottom:3px solid var(--yellow);padding:9px 18px;
+  }
+  .ab-play{
+    flex:0 0 auto;width:40px;height:40px;border:2.5px solid var(--yellow);
+    background:transparent;color:var(--yellow);font-size:.95rem;cursor:pointer;
+    display:flex;align-items:center;justify-content:center;transition:all .15s ease;
+  }
+  .ab-play:hover{background:var(--yellow);color:var(--ink)}
+  .ab-meta{flex:0 0 auto;min-width:0}
+  .ab-track{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:.85rem;letter-spacing:.04em;color:var(--yellow);line-height:1.1;white-space:nowrap}
+  .ab-sub{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(243,234,216,.55);font-weight:700}
+  .ab-progress{flex:1;height:10px;background:rgba(242,194,48,.18);border:2px solid var(--yellow);cursor:pointer;position:relative;min-width:60px}
+  .ab-bar{position:absolute;inset:0;width:0%;background:var(--yellow)}
+  .ab-time{flex:0 0 auto;font-size:.7rem;font-weight:700;letter-spacing:.06em;color:var(--yellow);min-width:84px;text-align:right;font-variant-numeric:tabular-nums}
+  @media(max-width:600px){.ab-sub{display:none}.ab-time{min-width:64px;font-size:.62rem}.ab-track{font-size:.72rem}}
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:fixed;top:62px;left:0;right:0;z-index:50;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px 24px;background:rgba(242,194,48,.92);backdrop-filter:blur(8px);
+    border-bottom:3px solid var(--ink);
+  }
+  nav .logo{font-family:'Archivo Black',sans-serif;font-size:1rem;letter-spacing:.08em;color:var(--ink);text-transform:uppercase}
+  nav .links{display:flex;gap:26px;align-items:center}
+  nav .links a{color:var(--ink);font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+  nav .links a:hover{color:var(--blue)}
+
+  /* ---------- HERO ---------- */
+  header{
+    min-height:100svh;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;
+    padding:170px 6vw 90px;overflow:hidden;
+    background:radial-gradient(circle at 85% 15%, rgba(253,246,227,.5), transparent 40%), var(--yellow);
+  }
+  header > *{position:relative;z-index:1}
+  .eyebrow{font-family:'Archivo Black',sans-serif;font-size:clamp(.95rem,2vw,1.3rem);letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+  h1{
+    font-family:'Archivo Black',sans-serif;text-transform:uppercase;
+    font-size:clamp(3rem, 8.4vw, 6.6rem);line-height:.9;letter-spacing:-.01em;color:var(--paper);
+    text-shadow:-3px 3px 0 var(--ink),-6px 6px 0 var(--ink),-9px 9px 0 var(--ink),-13px 13px 0 var(--ink);
+  }
+  .release-line{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px}
+  .release-line span{font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;border:2.5px solid var(--ink);padding:5px 12px;background:var(--paper)}
+  .release-line span.hot{background:var(--blue);color:#fff;border-color:var(--ink)}
+  .tagline{margin-top:22px;font-size:clamp(1rem,2vw,1.25rem);max-width:540px;font-weight:500}
+  .tagline b{background:var(--blue);color:#fff;padding:1px 8px}
+  .hero-cta{margin-top:32px;display:flex;gap:16px;flex-wrap:wrap}
+  .rise{opacity:0;transform:translateY(34px);animation:rise .7s cubic-bezier(.2,.8,.25,1) forwards}
+  .rise.d1{animation-delay:.05s}.rise.d2{animation-delay:.18s}.rise.d3{animation-delay:.32s}
+  .rise.d4{animation-delay:.46s}.rise.d5{animation-delay:.6s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion: reduce){.rise{animation:none;opacity:1;transform:none}}
+
+  /* album cover: versione tipografica (come il press kit) + immagine reale sopra se esiste */
+  .cover-wrap{position:relative;justify-self:center;width:min(100%,470px)}
+  .cover{
+    position:relative;aspect-ratio:1/1;background:var(--yellow);overflow:hidden;
+    border:5px solid var(--ink);box-shadow:14px 16px 0 var(--ink);transform:rotate(3deg);
+    display:flex;flex-direction:column;justify-content:space-between;padding:7% 8%;
+    animation:floaty 7s ease-in-out infinite;
+  }
+  .cover::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.08;background-image:radial-gradient(var(--ink) 1.2px, transparent 1.2px);background-size:12px 12px}
+  .cover .c-band{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:clamp(.7rem,1.6vw,1rem);letter-spacing:.06em}
+  .cover .c-title{
+    font-family:'Archivo Black',sans-serif;text-transform:uppercase;color:var(--paper);
+    font-size:clamp(2.3rem,6.4vw,4.4rem);line-height:.88;
+    text-shadow:-2px 2px 0 var(--ink),-4px 4px 0 var(--ink),-6px 6px 0 var(--ink),-9px 9px 0 var(--ink);
+  }
+  .cover .c-foot{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:clamp(.6rem,1.3vw,.8rem);letter-spacing:.1em}
+  .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}
+  .sticker{
+    position:absolute;bottom:-26px;right:-22px;z-index:3;
+    background:var(--blue);color:#fff;font-family:'Archivo Black',sans-serif;text-transform:uppercase;
+    font-size:.8rem;letter-spacing:.14em;text-align:center;line-height:1.5;
+    padding:14px 20px;border:3px solid var(--ink);box-shadow:var(--shadow);
+    transform:rotate(-8deg);animation:wobble 5s ease-in-out infinite;
+  }
+  @keyframes wobble{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(-5deg)}}
+  @keyframes floaty{0%,100%{transform:rotate(3deg) translateY(0)}50%{transform:rotate(1.5deg) translateY(-8px)}}
+  @media (prefers-reduced-motion: reduce){.cover,.sticker{animation:none}}
+
+  /* ---------- TICKER ---------- */
+  .ticker-wrap{background:var(--ink);overflow:hidden;white-space:nowrap;padding:16px 0;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+  .ticker{display:inline-block;animation:scroll 42s linear infinite}
+  .ticker-wrap:hover .ticker{animation-play-state:paused}
+  .ticker span{font-family:'Archivo Black',sans-serif;font-size:1.3rem;letter-spacing:.08em;text-transform:uppercase;color:var(--yellow);margin:0 26px}
+  .ticker .dot{color:var(--blue)}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion: reduce){.ticker{animation:none}html{scroll-behavior:auto}}
+
+  /* ---------- SECTIONS ---------- */
+  section{padding:96px 24px}
+  .inner{max-width:var(--max);margin:0 auto}
+  h2{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.02;margin-bottom:16px}
+  .lead{font-size:1.12rem;max-width:680px}
+
+  /* why book */
+  #why{background:var(--paper)}
+  .why-grid{margin-top:50px;display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .why-card{border:3px solid var(--ink);padding:26px 24px;background:#fff;box-shadow:var(--shadow)}
+  .why-card .n{font-family:'Archivo Black',sans-serif;font-size:2.2rem;line-height:1;color:var(--blue);-webkit-text-stroke:1px var(--ink);text-shadow:3px 3px 0 var(--ink)}
+  .why-card h3{font-family:'Archivo Black',sans-serif;font-size:1.2rem;text-transform:uppercase;line-height:1.08;margin:14px 0 8px}
+  .why-card p{font-size:.95rem}
+
+  /* listen */
+  #listen{background:var(--ink);color:var(--paper)}
+  #listen .label{background:var(--yellow);color:var(--ink)}
+  #listen .lead{color:rgba(253,246,227,.85)}
+  .listen-grid{margin-top:46px;display:grid;gap:44px;grid-template-columns:1.1fr .9fr;align-items:start}
+  .tracklist{list-style:none;border-top:2px solid rgba(242,194,48,.35)}
+  .tracklist li{display:flex;align-items:center;gap:16px;padding:13px 4px;border-bottom:2px solid rgba(242,194,48,.18)}
+  .tracklist .num{font-family:'Archivo Black',sans-serif;color:var(--yellow);width:28px;flex:0 0 auto;font-size:.95rem}
+  .tracklist .t{flex:1;min-width:0}
+  .tracklist .t b{display:block;font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-weight:400;font-size:1rem;letter-spacing:.02em;line-height:1.2}
+  .tracklist .t small{font-size:.78rem;opacity:.65}
+  .tag{flex:0 0 auto;font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:4px 9px;border:2px solid var(--yellow);color:var(--yellow);white-space:nowrap}
+  .tag.out{background:var(--yellow);color:var(--ink)}
+  .tag.focus{border-color:#fff;color:#fff}
+  .track-play{flex:0 0 auto;width:36px;height:36px;border:2.5px solid var(--yellow);background:transparent;color:var(--yellow);cursor:pointer;font-size:.85rem;display:flex;align-items:center;justify-content:center;transition:all .15s ease}
+  .track-play:hover,.track-play.on{background:var(--yellow);color:var(--ink)}
+  .listen-side{display:flex;flex-direction:column;gap:24px}
+  .stream-box{border:3px solid var(--yellow);padding:26px;background:#0c0f12}
+  .stream-box h3{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:1.25rem;line-height:1.1;color:var(--yellow);margin-bottom:10px}
+  .stream-box p{font-size:.95rem;color:rgba(253,246,227,.85);margin-bottom:20px}
+  .stream-box .btn{background:var(--yellow);color:var(--ink)!important;border-color:var(--yellow)}
+  .stream-box .btn:hover{background:var(--blue);color:#fff!important;border-color:var(--yellow);box-shadow:4px 4px 0 var(--yellow)}
+  .spotify-embed{border:3px solid var(--yellow);line-height:0}
+
+  /* timeline */
+  #campaign{background:var(--yellow)}
+  .timeline{margin-top:50px;display:grid;gap:22px;grid-template-columns:repeat(4,1fr);position:relative}
+  .step{position:relative;border:3px solid var(--ink);background:var(--paper);box-shadow:var(--shadow);padding:22px 20px 24px}
+  .step:nth-child(odd){transform:rotate(-1deg)}
+  .step:nth-child(even){transform:rotate(1deg)}
+  .step .date{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:clamp(1.9rem,3.2vw,2.5rem);line-height:.95;color:var(--yellow);text-shadow:-2px 2px 0 var(--ink),-4px 4px 0 var(--ink),-6px 6px 0 var(--ink)}
+  .step .yr{font-size:.7rem;font-weight:700;letter-spacing:.2em;margin-top:8px;opacity:.6}
+  .step .kind{display:inline-block;margin:16px 0 8px;font-size:.64rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:3px 9px}
+  .step h3{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:1.1rem;line-height:1.1}
+  .step p{font-size:.85rem;margin-top:6px}
+  .step.album{background:var(--blue);color:#fff}
+  .step.album .kind{background:var(--yellow);color:var(--ink)}
+  .step.album .date{color:var(--yellow)}
+  .campaign-note{margin-top:40px;font-size:.98rem;font-weight:500;max-width:720px}
+
+  /* credits */
+  #record{background:var(--paper)}
+  .credits{margin-top:46px;display:grid;gap:26px;grid-template-columns:1fr 1fr}
+  .credit-box{border:3px solid var(--ink);background:#fff;box-shadow:var(--shadow);padding:26px 24px}
+  .credit-box h3{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:1rem;letter-spacing:.12em;margin-bottom:14px;color:var(--blue)}
+  .person{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:2px solid rgba(21,21,15,.1)}
+  .person:last-child{border-bottom:none}
+  .person b{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-weight:400;font-size:1rem}
+  .person span{font-size:.85rem;text-align:right;opacity:.75}
+  .prod-line{margin-top:30px;font-size:.98rem;max-width:820px}
+  .prod-line b{font-weight:700}
+
+  /* live */
+  #live{background:var(--night);color:var(--paper)}
+  #live .label{background:var(--yellow);color:var(--ink)}
+  #live .lead{color:rgba(253,246,227,.85)}
+  .live-grid{margin-top:44px}
+  .video{position:relative;aspect-ratio:16/9;border:3px solid var(--yellow);background:#000}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .live-photos{margin-top:24px;display:grid;gap:24px;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .photo{border:3px solid var(--yellow);overflow:hidden;background:#000;aspect-ratio:3/2}
+  .photo img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+  .photo:hover img{transform:scale(1.04)}
+  .stats{margin-top:46px;display:flex;gap:44px;flex-wrap:wrap}
+  .stats b{display:block;font-family:'Archivo Black',sans-serif;font-size:2.3rem;line-height:1;color:var(--yellow)}
+  .stats span{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;opacity:.7}
+  .pioneers{margin-top:30px;font-style:italic;font-size:.98rem;opacity:.75;max-width:680px}
+
+  /* formats (identici al sito) */
+  #formats{background:var(--yellow)}
+  .formats-grid{margin-top:46px;display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:stretch}
+  .format-card{position:relative;display:flex;flex-direction:column;border:3px solid var(--ink);background:#fff;box-shadow:var(--shadow);padding:26px 24px 0;overflow:hidden}
+  .format-num{font-family:'Archivo Black',sans-serif;font-size:2.2rem;line-height:1;color:var(--blue);-webkit-text-stroke:1px var(--ink);text-shadow:3px 3px 0 var(--ink)}
+  .format-card h4{font-family:'Archivo Black',sans-serif;font-size:1.35rem;text-transform:uppercase;line-height:1.04;margin:12px 0 4px}
+  .format-size{display:inline-block;align-self:flex-start;font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:3px 9px}
+  .format-card>p{font-size:.93rem;margin:16px 0 18px}
+  .format-for{font-size:.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;opacity:.6;margin-bottom:8px}
+  .format-tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
+  .format-tags span{font-size:.72rem;font-weight:600;border:2px solid var(--ink);padding:3px 9px;background:var(--paper)}
+  .format-dur{margin:auto -24px 0;background:var(--ink);color:var(--paper);font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:12px 24px;text-align:center}
+  .format-dur b{color:var(--yellow)}
+
+  /* booking */
+  #booking{background:var(--blue);color:#fff;text-align:center}
+  #booking .label{background:var(--yellow);color:var(--ink)}
+  #booking h2{color:#fff;text-shadow:4px 4px 0 var(--ink)}
+  #booking .lead{margin:0 auto;color:rgba(255,255,255,.92)}
+  .booking-mail{display:block;margin:30px auto 6px;font-family:'Archivo Black',sans-serif;font-size:clamp(1.15rem,4.2vw,2.4rem);letter-spacing:.02em;color:#fff;word-break:break-word}
+  .booking-mail:hover{color:var(--yellow)}
+  .book-cta{margin-top:30px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  #booking .btn{background:var(--yellow);color:var(--ink)!important;border-color:var(--ink)}
+  #booking .btn:hover{background:var(--ink);color:var(--yellow)!important}
+  #booking .btn.ghost{background:transparent;color:#fff!important;border-color:#fff}
+  #booking .btn.ghost:hover{background:#fff;color:var(--blue)!important;border-color:var(--ink)}
+  .materials{margin:46px auto 0;max-width:760px;display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
+  .materials a,.materials div{display:block;border:3px solid var(--ink);background:var(--paper);color:var(--ink);padding:16px 14px;box-shadow:4px 4px 0 var(--ink);text-align:left}
+  .materials b{display:block;font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-weight:400;font-size:.92rem}
+  .materials span{font-size:.75rem;opacity:.7}
+  .materials a:hover{background:var(--yellow)}
+  .socials{margin-top:42px;display:flex;gap:28px;justify-content:center;flex-wrap:wrap}
+  .socials a{font-size:.85rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fff;border-bottom:2px solid var(--yellow);padding-bottom:3px}
+  .socials a:hover{color:var(--yellow)}
+  footer{background:var(--ink);padding:32px 24px;text-align:center;font-size:.8rem;color:rgba(253,246,227,.6)}
+  footer a{color:var(--yellow)}
+
+  .sticky-book{display:none;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--ink);padding:12px 16px;text-align:center;border-top:3px solid var(--yellow)}
+  .sticky-book a{display:block;font-family:'Archivo Black',sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--yellow);font-size:1rem}
+
+  @media(max-width:980px){
+    header{grid-template-columns:1fr;text-align:center;gap:60px;padding-top:160px}
+    .release-line,.hero-cta{justify-content:center}
+    .tagline{margin-left:auto;margin-right:auto}
+    .cover-wrap{width:min(86%,380px)}
+    .timeline{grid-template-columns:1fr 1fr}
+    .listen-grid{grid-template-columns:1fr}
+  }
+  @media(max-width:820px){
+    nav .links a:not(.btn){display:none}
+    nav{padding:10px 16px}
+    nav .logo{font-size:.78rem}
+    nav .btn{padding:9px 14px;font-size:.8rem}
+    header{padding-top:150px}
+    section{padding:72px 20px}
+    .credits{grid-template-columns:1fr}
+    .materials{grid-template-columns:1fr}
+    .sticky-book{display:block}
+    footer{padding-bottom:84px}
+  }
+  @media(max-width:560px){
+    .timeline{grid-template-columns:1fr}
+    .step:nth-child(odd),.step:nth-child(even){transform:none}
+    .tracklist .tag{display:none}
+    .tracklist .tag.out{display:inline-block}
+    .live-photos{grid-template-columns:1fr 1fr}
+    .live-photos .photo:last-child{display:none}
+    .stats{gap:28px}
+  }
+</style>
+</head>
+<body>
+
+<!-- Player: SOLO brani già pubblicati. Niente inediti su questa pagina (i file sarebbero scaricabili). -->
+<div class="audiobar" id="audiobar">
+  <button class="ab-play" id="ab-play" aria-label="Play Why Not?">▶</button>
+  <div class="ab-meta">
+    <div class="ab-track">Why Not?</div>
+    <div class="ab-sub">Out now · from the new album</div>
+  </div>
+  <div class="ab-progress" id="ab-progress" role="slider" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <div class="ab-bar" id="ab-bar"></div>
+  </div>
+  <span class="ab-time" id="ab-time">0:00 / 0:00</span>
+</div>
+
+<nav>
+  <a class="logo" href="/">The Sweet Life Society</a>
+  <div class="links">
+    <a href="#listen">Listen</a>
+    <a href="#campaign">Release</a>
+    <a href="#live">Live</a>
+    <a href="#formats">Formats</a>
+    <a class="btn" href="#booking">Book 2027</a>
+  </div>
+</nav>
+
+<header class="halftone">
+  <div>
+    <p class="eyebrow rise d1">The Sweet Life Society · New album</p>
+    <h1 class="rise d2">Good<br>Vibes<br>for the<br>Masses</h1>
+    <div class="release-line rise d3">
+      <span class="hot">Out 30 April 2027</span>
+      <span>10 tracks</span>
+      <span>Freshly Squeezed (UK)</span>
+    </div>
+    <p class="tagline rise d3"><b>The fourth album</b> from Italy's 9-piece party band: brass, live electronics, hip hop, Caribbean grooves and UK bass. Three singles from January. <strong>Now booking 2027.</strong></p>
+    <div class="hero-cta rise d4">
+      <a class="btn big" href="#booking">Book us for 2027</a>
+      <a class="btn big ghost" href="#listen">Listen</a>
+    </div>
+  </div>
+
+  <div class="cover-wrap rise d5">
+    <div class="sticker">★ New album ★<br>30.04.2027</div>
+    <div class="cover" aria-label="Good Vibes for the Masses — album cover">
+      <div class="c-band">The Sweet Life Society</div>
+      <div class="c-title">Good<br>Vibes<br>for the<br>Masses</div>
+      <div class="c-foot">New album // 2027</div>
+      <!-- Cover reale: salvare l'artwork come assets/img/album-cover.jpg e comparirà qui da solo -->
+      <img src="../assets/img/album-cover.jpg" alt="Good Vibes for the Masses — album artwork" onerror="this.remove()">
+    </div>
+  </div>
+</header>
+
+<div class="ticker-wrap" aria-label="Festivals played">
+  <div class="ticker">
+    <span>Glastonbury</span><span class="dot">★</span><span>Boomtown</span><span class="dot">★</span><span>Fusion Festival</span><span class="dot">★</span><span>Lowlands</span><span class="dot">★</span><span>Eurosonic</span><span class="dot">★</span><span>Bestival</span><span class="dot">★</span><span>Lovebox</span><span class="dot">★</span><span>Wilderness</span><span class="dot">★</span><span>Latitude</span><span class="dot">★</span><span>Paradiso Amsterdam</span><span class="dot">★</span><span>Village Underground</span><span class="dot">★</span><span>Eurovision Village</span><span class="dot">★</span>
+    <span>Glastonbury</span><span class="dot">★</span><span>Boomtown</span><span class="dot">★</span><span>Fusion Festival</span><span class="dot">★</span><span>Lowlands</span><span class="dot">★</span><span>Eurosonic</span><span class="dot">★</span><span>Bestival</span><span class="dot">★</span><span>Lovebox</span><span class="dot">★</span><span>Wilderness</span><span class="dot">★</span><span>Latitude</span><span class="dot">★</span><span>Paradiso Amsterdam</span><span class="dot">★</span><span>Village Underground</span><span class="dot">★</span><span>Eurovision Village</span><span class="dot">★</span>
+  </div>
+</div>
+
+<!-- WHY BOOK -->
+<section id="why">
+  <div class="inner">
+    <span class="label">Why 2027</span>
+    <h2>A new record, a full campaign, a proven show</h2>
+    <p class="lead">2027 is the year the new album and the live show meet. Here is what that means for your stage.</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="n">01</div>
+        <h3>New songs, road-tested</h3>
+        <p>The album tracks are already part of the live set. Your audience gets the new record played the way it was built: for dancefloors.</p>
+      </div>
+      <div class="why-card">
+        <div class="n">02</div>
+        <h3>Momentum behind your date</h3>
+        <p>Three singles from January to March, then the album on 30 April, released by UK label Freshly Squeezed with playlist pitching and a social campaign.</p>
+      </div>
+      <div class="why-card">
+        <div class="n">03</div>
+        <h3>Proven on big stages</h3>
+        <p>Glastonbury, Boomtown, Lowlands, Fusion, Eurosonic, Bestival: fifteen years of festivals and clubs across Europe.</p>
+      </div>
+      <div class="why-card">
+        <div class="n">04</div>
+        <h3>A format for every bill</h3>
+        <p>Full 9-piece band, a 4–5 piece soundsystem or a DJ set. One conversation, three ways to fit your stage and budget.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LISTEN -->
+<section id="listen">
+  <div class="inner">
+    <span class="label">Listen</span>
+    <h2>Ten tracks of good vibes</h2>
+    <p class="lead">A tribute to the transformative power of music: energy and good vibrations, with human connection at the centre. Music as a bridge between people, dance as an expression of freedom.</p>
+
+    <div class="listen-grid">
+      <ol class="tracklist">
+        <li><span class="num">01</span><span class="t"><b>Down Low</b><small>Giulietta Passera</small></span><span class="tag focus">Focus track</span></li>
+        <li><span class="num">02</span><span class="t"><b>Mama</b><small>AVEX, Giulietta Passera</small></span></li>
+        <li><span class="num">03</span><span class="t"><b>Momento</b><small>Moreno Turi (Emenél), Giulietta Passera</small></span><span class="tag">Single · 15 Jan</span></li>
+        <li><span class="num">04</span><span class="t"><b>Stand Rise Speak</b><small>Giulietta Passera, AVEX</small></span><span class="tag">Single · 19 Mar</span></li>
+        <li><span class="num">05</span><span class="t"><b>Why Not?</b><small>AVEX</small></span><span class="tag out">Out now</span><button class="track-play" id="tp-whynot" aria-label="Play Why Not?">▶</button></li>
+        <li><span class="num">06</span><span class="t"><b>Bluesman</b><small>AVEX, Giulietta Passera</small></span></li>
+        <li><span class="num">07</span><span class="t"><b>Stress</b><small>feat. Davide Shorty, AVEX &amp; Ottoni Animati</small></span><span class="tag">Single · 12 Feb</span></li>
+        <li><span class="num">08</span><span class="t"><b>Hoa</b><small>AVEX, Giulietta Passera</small></span></li>
+        <li><span class="num">09</span><span class="t"><b>Infinite Nothing of the Soul</b><small>Giulietta Passera</small></span></li>
+        <li><span class="num">10</span><span class="t"><b>From Today</b><small>AVEX · with Gianluca Petrella &amp; Peter Miyakawa</small></span></li>
+      </ol>
+
+      <div class="listen-side">
+        <div class="stream-box">
+          <h3>Hear the full album now</h3>
+          <!-- Se avete un link privato (SoundCloud privato / DISCO), mettetelo qui al posto del mailto -->
+          <p>The album is unreleased until 30 April. Promoters and festivals get a private stream of all ten tracks: just ask.</p>
+          <a class="btn js-mail" data-subject="Private album stream" href="mailto:thesweetlifesociety@gmail.com?subject=Private%20album%20stream%20%E2%80%94%20Good%20Vibes%20for%20the%20Masses">Request private stream</a>
+        </div>
+        <div class="spotify-embed">
+          <iframe src="https://open.spotify.com/embed/artist/55r0EuAbEydKlf5tOL6Ete?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="The Sweet Life Society on Spotify"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RELEASE CAMPAIGN -->
+<section id="campaign">
+  <div class="inner">
+    <span class="label">Release campaign</span>
+    <h2>Four moments, one build-up</h2>
+    <p class="lead">Each release is spaced to build its own momentum on streaming platforms, so by summer the songs are already out there.</p>
+    <div class="timeline">
+      <div class="step">
+        <div class="date">15 Jan</div><div class="yr">2027</div>
+        <span class="kind">Single 01</span>
+        <h3>Momento</h3>
+        <p>Moreno Turi &amp; Giulietta Passera</p>
+      </div>
+      <div class="step">
+        <div class="date">12 Feb</div><div class="yr">2027</div>
+        <span class="kind">Single 02</span>
+        <h3>Stress</h3>
+        <p>feat. Davide Shorty, AVEX &amp; Ottoni Animati</p>
+      </div>
+      <div class="step">
+        <div class="date">19 Mar</div><div class="yr">2027</div>
+        <span class="kind">Single 03</span>
+        <h3>Stand Rise Speak</h3>
+        <p>Giulietta Passera &amp; AVEX</p>
+      </div>
+      <div class="step album">
+        <div class="date">30 Apr</div><div class="yr">2027</div>
+        <span class="kind">Album</span>
+        <h3>Good Vibes for the Masses</h3>
+        <p>10 tracks · Freshly Squeezed</p>
+      </div>
+    </div>
+    <p class="campaign-note">Booking for the 2027 festival season puts the show right after the album drop, with the band's biggest new songs fresh in the audience's ears.</p>
+  </div>
+</section>
+
+<!-- CREDITS -->
+<section id="record">
+  <div class="inner">
+    <span class="label">On the record</span>
+    <h2>Voices &amp; guests</h2>
+    <div class="credits">
+      <div class="credit-box">
+        <h3>Voices</h3>
+        <div class="person"><b>Giulietta Passera</b><span>Lead vocals</span></div>
+        <div class="person"><b>AVEX</b><span>Lead vocals &amp; MC</span></div>
+        <div class="person"><b>Moreno Turi (Emenél)</b><span>Vocals on Momento</span></div>
+      </div>
+      <div class="credit-box">
+        <h3>Guests</h3>
+        <div class="person"><b>Davide Shorty</b><span>Vocals on Stress</span></div>
+        <div class="person"><b>Ottoni Animati</b><span>Brass on Stress</span></div>
+        <div class="person"><b>Gianluca Petrella</b><span>Trombone on From Today</span></div>
+        <div class="person"><b>Peter Miyakawa</b><span>Guitar on From Today</span></div>
+      </div>
+    </div>
+    <p class="prod-line">Music written and produced by <b>Gabriele Concas</b> and <b>Matteo Marini</b>, with Massimo Marcher (trumpet), Diego Grassedonio (saxophone), Mattia Bonifacino (bass) and Giacomo Rosso (guitar).</p>
+  </div>
+</section>
+
+<!-- LIVE -->
+<section id="live">
+  <div class="inner">
+    <span class="label">Live</span>
+    <h2>Built for festivals</h2>
+    <p class="lead">An explosive party machine built around human connection: a powerful brass section, live electronics, MCs and a dancefloor that never stops.</p>
+    <div class="live-grid">
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/gumofJhei9I" title="The Sweet Life Society — Live" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="live-photos">
+        <div class="photo"><img src="../assets/img/band-crowd-2.png" alt="The Sweet Life Society on stage in front of a festival crowd" loading="lazy"></div>
+        <div class="photo"><img src="../assets/img/band-crowd-1.png" alt="The band facing the crowd from the stage" loading="lazy"></div>
+        <div class="photo"><img src="../assets/img/eurovision_village2022.JPG" alt="The Sweet Life Society at Eurovision Village Torino 2022" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="stats">
+      <div><b>9</b><span>On stage</span></div>
+      <div><b>500+</b><span>Shows played</span></div>
+      <div><b>20+</b><span>Countries</span></div>
+      <div><b>2008</b><span>Since</span></div>
+    </div>
+    <p class="pioneers">Among the pioneers of electro swing in Italy and Europe, the band has grown into its own blend of brass, bass music, hip hop and Caribbean sounds.</p>
+  </div>
+</section>
+
+<!-- FORMATS (stessi testi del sito principale) -->
+<section id="formats">
+  <div class="inner">
+    <span class="label">Live formats</span>
+    <h2>Three formats. Every stage.</h2>
+    <p class="lead">Designed for different contexts and budgets, from main-stage festivals to late-night clubs and intimate dancefloors.</p>
+    <div class="formats-grid">
+      <article class="format-card">
+        <span class="format-num">01</span>
+        <h4>Full Live Band</h4>
+        <span class="format-size">9 musicians on stage</span>
+        <p>The original and most complete Sweet Life Society experience. A powerful live show fusing MCs and vocalists, a full brass section, live instruments, drum machines, samplers and electronic production — vintage sounds, reggae, hip hop, dub and bass music in one.</p>
+        <div class="format-for">Perfect for</div>
+        <div class="format-tags"><span>Festivals</span><span>Concert venues</span><span>Main stages</span><span>Cultural events</span></div>
+        <div class="format-dur">Duration · <b>75–90 min</b></div>
+      </article>
+      <article class="format-card">
+        <span class="format-num">02</span>
+        <h4>Sweet Life Soundsystem</h4>
+        <span class="format-size">4–5 musicians on stage</span>
+        <p>A more electronic and flexible version, built around a DJ and live dub setup and enriched by live vocals, MCs and brass. Original tracks meet the best of the global bass scene — drum &amp; bass, dub, reggae, tropical and UK bass — evolving from a concert into a dancefloor journey.</p>
+        <div class="format-for">Perfect for</div>
+        <div class="format-tags"><span>Clubs</span><span>Electronic festivals</span><span>Alternative venues</span><span>Late-night stages</span></div>
+        <div class="format-dur">Duration · <b>90 min – 3 hrs</b></div>
+      </article>
+      <article class="format-card">
+        <span class="format-num">03</span>
+        <h4>DJ Set</h4>
+        <span class="format-size">Gabriele Concas &amp; Matteo Marini</span>
+        <p>Before touring as a live band, the duo spent years running parties, club nights and festival stages. The DJ Set distils fifteen-plus years of musical research into an eclectic, high-energy selection — global beats, bass music, reggae, funk, hip hop, tropical sounds and dancefloor classics.</p>
+        <div class="format-for">Perfect for</div>
+        <div class="format-tags"><span>Intimate venues</span><span>Large festival dancefloors</span></div>
+        <div class="format-dur">Duration · <b>1–4 hrs</b></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+  <div class="inner">
+    <span class="label">Booking 2027</span>
+    <h2>Bring Good Vibes to your stage</h2>
+    <p class="lead">Now booking festivals, clubs and showcases across Europe for 2027. Send us your dates and we will come back with availability, fee and routing.</p>
+    <a class="booking-mail js-mail" data-subject="Booking 2027" href="mailto:thesweetlifesociety@gmail.com?subject=Booking%202027%20%E2%80%94%20The%20Sweet%20Life%20Society">thesweetlifesociety@gmail.com</a>
+    <div class="book-cta">
+      <a class="btn big js-mail" data-subject="Booking 2027" href="mailto:thesweetlifesociety@gmail.com?subject=Booking%202027%20%E2%80%94%20The%20Sweet%20Life%20Society">Request availability</a>
+      <a class="btn big ghost js-mail" data-subject="Private album stream" href="mailto:thesweetlifesociety@gmail.com?subject=Private%20album%20stream%20%E2%80%94%20Good%20Vibes%20for%20the%20Masses">Get the album stream</a>
+    </div>
+    <div class="materials">
+      <a href="https://drive.google.com/file/d/1gxpjyLdgqpHXocHvpUk_gfN2pv4eywaV/view?usp=sharing" target="_blank" rel="noopener"><b>Press kit</b><span>PDF · download</span></a>
+      <div><b>Tech rider</b><span>Stage plot &amp; rider on request</span></div>
+      <div><b>Hi-res photos</b><span>Press pictures on request</span></div>
+    </div>
+    <div class="socials">
+      <a href="https://open.spotify.com/artist/55r0EuAbEydKlf5tOL6Ete" target="_blank" rel="noopener">Spotify</a>
+      <a href="https://www.instagram.com/the_sweet_life_society" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.youtube.com/@thesweetlifesociety" target="_blank" rel="noopener">YouTube</a>
+      <a href="/">Website</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © The Sweet Life Society — Torino, Italy · <a href="/">sweetlifesociety.com</a> · Spreading good vibes all around
+</footer>
+
+<div class="sticky-book"><a class="js-mail" data-subject="Booking 2027" href="mailto:thesweetlifesociety@gmail.com?subject=Booking%202027%20%E2%80%94%20The%20Sweet%20Life%20Society">★ Book 2027 ★</a></div>
+
+<script>
+  // reveal on scroll (con failsafe, come il sito)
+  document.querySelectorAll('section .inner').forEach(function(el){ el.classList.add('reveal'); });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:0.08, rootMargin:'0px 0px -5% 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+    setTimeout(function(){
+      document.querySelectorAll('.reveal:not(.in)').forEach(function(el){
+        if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('in');
+      });
+    }, 1500);
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // campagna: ?c=de-festivals → finisce nell'oggetto delle mail, così sapete da quale lista arriva la risposta
+  (function(){
+    var c = '';
+    try { c = (new URLSearchParams(location.search).get('c') || '').replace(/[^a-z0-9_-]/gi,'').slice(0,40); } catch(e){}
+    document.querySelectorAll('.js-mail').forEach(function(a){
+      var subj = (a.getAttribute('data-subject') || 'Booking 2027') + ' — The Sweet Life Society' + (c ? ' [' + c + ']' : '');
+      a.href = 'mailto:thesweetlifesociety@gmail.com?subject=' + encodeURIComponent(subj);
+    });
+  })();
+
+  // audio: solo "Why Not?" (già pubblicato)
+  (function(){
+    var audio = new Audio('../assets/audio/why-not.mp3');
+    audio.preload = 'metadata';
+    var btn = document.getElementById('ab-play'), bar = document.getElementById('ab-bar'),
+        prog = document.getElementById('ab-progress'), time = document.getElementById('ab-time'),
+        tp = document.getElementById('tp-whynot');
+    function fmt(s){ if (!isFinite(s)) return '0:00'; var m=Math.floor(s/60), x=Math.floor(s%60); return m+':'+(x<10?'0':'')+x; }
+    function sync(){ var on = !audio.paused; btn.textContent = on ? '❚❚' : '▶'; tp.textContent = on ? '❚❚' : '▶'; tp.classList.toggle('on', on); }
+    function toggle(){ if (audio.paused){ audio.play().catch(function(){ time.textContent='audio n/a'; }); } else { audio.pause(); } }
+    btn.addEventListener('click', toggle);
+    tp.addEventListener('click', toggle);
+    audio.addEventListener('play', sync); audio.addEventListener('pause', sync);
+    audio.addEventListener('loadedmetadata', function(){ time.textContent = '0:00 / ' + fmt(audio.duration); });
+    audio.addEventListener('timeupdate', function(){
+      if (!audio.duration) return;
+      var p = audio.currentTime / audio.duration * 100;
+      bar.style.width = p + '%'; prog.setAttribute('aria-valuenow', Math.round(p));
+      time.textContent = fmt(audio.currentTime) + ' / ' + fmt(audio.duration);
+    });
+    audio.addEventListener('ended', function(){ bar.style.width='0%'; sync(); });
+    prog.addEventListener('click', function(e){
+      if (!audio.duration) return;
+      var r = prog.getBoundingClientRect();
+      audio.currentTime = ((e.clientX - r.left) / r.width) * audio.duration;
+    });
+  })();
+</script>
+</body>
+</html>
